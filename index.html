@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fatma Shaheen | Portfolio</title>
+<style>
+:root{--bg:#f5f8fc;--card:#fff;--text:#14213d;--muted:#5b6b82;--accent:#1769d1;--line:#dde5f0}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1626;--card:#16233a;--text:#eaf1fb;--muted:#9db0c9;--accent:#5aa9ff;--line:#26385a}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:20px}
+header{text-align:center;padding:32px 16px 8px}
+.photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid var(--accent)}
+.initials{width:150px;height:150px;border-radius:50%;margin:0 auto;border:4px solid var(--accent);display:none;align-items:center;justify-content:center;font-size:48px;font-weight:700;color:var(--accent);background:var(--card)}
+h1{margin:16px 0 4px;font-size:1.5rem}
+.sub{color:var(--muted);margin:0}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:16px}
+h2{margin:0 0 10px;font-size:1.1rem;color:var(--accent)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:.9rem}
+.proj{padding:10px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0}
+.proj h3{margin:0;font-size:1rem}
+.proj p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
+a{color:var(--accent);word-break:break-word}
+ul{margin:0;padding-left:20px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:24px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img class="photo" id="photo" src="photo.jpg" alt="Fatma Shaheen">
+  <div class="initials" id="initials">FS</div>
+  <h1>Fatma Alzahraa Mohamed Abdelhamed Mohamed Shaheen</h1>
+  <p class="sub">Computer Science, Level 1 &middot; ID: 26030253</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>I am a first-year Computer Science student who enjoys learning new technologies and building practical projects. I am developing my skills in programming, web development, and teamwork, and I am eager to grow through hands-on experience.</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="tags"><span class="tag">Microsoft Word</span><span class="tag">Microsoft Excel</span></div>
+</section>
+
+<section>
+  <h2>Currently Learning</h2>
+  <div class="tags"><span class="tag">Programming</span><span class="tag">HTML &amp; CSS</span><span class="tag">JavaScript</span><span class="tag">Git &amp; GitHub</span></div>
+</section>
+
+<section>
+  <h2>Projects &amp; Achievements</h2>
+  <div class="proj">
+    <h3>Computer World &mdash; Team Project</h3>
+    <p>An interactive educational website for the Introduction to Computer course, covering computer generations, components, number systems, quizzes, and a C++ code lab.</p>
+    <p><a href="https://github.com/mahmoudgab2000-wq/computerworldD">GitHub repository</a> &middot; <a href="https://mahmoudgab2000-wq.github.io/computerworldD/">Live website</a></p>
+  </div>
+  <div class="proj">
+    <h3>Physics Project &mdash; Gas Sensor</h3>
+    <p>A first-year physics course project on a gas sensor, a device that detects the presence of gas in the air.</p>
+  </div>
+  <div class="proj">
+    <h3>Introduction to Programming Project</h3>
+    <p>Course project completed as part of my first-year studies.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <ul>
+    <li>Email: <a href="mailto:shaheenfatma607@gmail.com">shaheenfatma607@gmail.com</a></li>
+    <li>GitHub: <a href="https://github.com/fatmashaheen203">github.com/fatmashaheen203</a></li>
+  </ul>
+</section>
+
+<footer>&copy; 2026 Fatma Shaheen</footer>
+</div>
+<script>
+document.getElementById('photo').onerror=function(){
+  this.style.display='none';
+  document.getElementById('initials').style.display='flex';
+};
+</script>
+</body>
+</html>
